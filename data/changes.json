@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T07:08:49.603767+00:00",
-  "currentRefreshedAt": "2026-12-08T07:08:46.274426+00:00",
+  "generatedAt": "2026-12-09T05:51:45.487583+00:00",
+  "currentRefreshedAt": "2026-12-09T05:51:40.389125+00:00",
   "historicalSnapshotAt": "2026-08-30T10:37:00.502047+00:00",
   "refreshScope": {
-    "parliamentaryFrom": "2026-11-30",
+    "parliamentaryFrom": "2026-12-01",
     "documentsRechecked": 32,
     "note": "Current parliamentary reports refreshed; historical SFS and version catalog retained."
   },
