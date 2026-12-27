@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T01:15:40.117930+00:00",
-  "currentRefreshedAt": "2026-12-26T01:15:36.906182+00:00",
+  "generatedAt": "2026-12-27T00:54:09.759146+00:00",
+  "currentRefreshedAt": "2026-12-27T00:54:05.429916+00:00",
   "historicalSnapshotAt": "2026-08-30T10:37:00.502047+00:00",
   "refreshScope": {
-    "parliamentaryFrom": "2026-12-18",
+    "parliamentaryFrom": "2026-12-19",
     "documentsRechecked": 32,
     "note": "Current parliamentary reports refreshed; historical SFS and version catalog retained."
   },
   "fetchMetrics": {
     "networkRequests": 66,
     "cacheHits": 0,
-    "bytesDownloaded": 9741969
+    "bytesDownloaded": 9741971
   },
   "scope": {
     "parliamentaryFrom": "1867-01-01",
